@@ -46,7 +46,10 @@ def transform_js(js):
       }
 
       function closeAllDropdowns() {
-        document.querySelectorAll('.nav-item.open').forEach((item) => item.classList.remove('open'));
+        document.querySelectorAll('.nav-item.open').forEach((item) => {
+          item.classList.remove('open');
+          item.querySelector('.submenu-toggle')?.setAttribute('aria-expanded', 'false');
+        });
         const navMenu = $('nav-menu');
         if (navMenu && navMenu.contains(document.activeElement)) document.activeElement.blur();
       }
@@ -70,7 +73,7 @@ def transform_js(js):
     a = js.index("        const navTrigger = e.target.closest('[data-nav]');")
     b = js.index("        const addBtn = e.target.closest('[data-add-id]');")
     js = js[:a] + """        const anchorLink = e.target.closest('#nav-menu a[href*="#"]');
-        if (anchorLink) { $('nav-menu').classList.remove('open'); $('mobile-menu-btn').setAttribute('aria-expanded', 'false'); closeAllDropdowns(); }
+        if (anchorLink) { $('nav-menu').classList.remove('open'); $('mobile-menu-btn').setAttribute('aria-expanded', 'false'); $('mobile-menu-btn').setAttribute('aria-label', 'Open menu'); closeAllDropdowns(); }
 
 """ + js[b:]
 

@@ -1,0 +1,2497 @@
+{
+ "home": {
+  "label": "Home page",
+  "fields": [
+   {
+    "name": "t001",
+    "label": "Slider 1 › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Slider 1 › Main heading",
+    "widget": "text"
+   },
+   {
+    "name": "t003",
+    "label": "Slider 1 › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t004",
+    "label": "Slider 2 › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t005",
+    "label": "Slider 2 › Heading 1",
+    "widget": "text"
+   },
+   {
+    "name": "t006",
+    "label": "Slider 2 › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t007",
+    "label": "Slider 3 › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t008",
+    "label": "Slider 3 › Heading 1",
+    "widget": "text"
+   },
+   {
+    "name": "t009",
+    "label": "Slider 3 › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t010",
+    "label": "Our Purpose › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t011",
+    "label": "Our Purpose › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t012",
+    "label": "Our Purpose › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t013",
+    "label": "Our Purpose › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t014",
+    "label": "Our Purpose › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t015",
+    "label": "Our Purpose › Subheading 2",
+    "widget": "string"
+   },
+   {
+    "name": "t016",
+    "label": "Our Purpose › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t017",
+    "label": "Our Purpose › Subheading 3",
+    "widget": "string"
+   },
+   {
+    "name": "t018",
+    "label": "Our Purpose › Paragraph 4",
+    "widget": "text"
+   },
+   {
+    "name": "t019",
+    "label": "What We Do › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t020",
+    "label": "What We Do › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t021",
+    "label": "What We Do › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t022",
+    "label": "What We Do › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t023",
+    "label": "What We Do › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t024",
+    "label": "What We Do › Link text 1",
+    "widget": "string"
+   },
+   {
+    "name": "t025",
+    "label": "What We Do › Subheading 2",
+    "widget": "string"
+   },
+   {
+    "name": "t026",
+    "label": "What We Do › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t027",
+    "label": "What We Do › Link text 2",
+    "widget": "string"
+   },
+   {
+    "name": "t028",
+    "label": "What We Do › Subheading 3",
+    "widget": "string"
+   },
+   {
+    "name": "t029",
+    "label": "What We Do › Paragraph 4",
+    "widget": "text"
+   },
+   {
+    "name": "t030",
+    "label": "What We Do › Link text 3",
+    "widget": "string"
+   },
+   {
+    "name": "t031",
+    "label": "From Our Farm › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t032",
+    "label": "From Our Farm › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t033",
+    "label": "From Our Farm › Paragraph 1",
+    "widget": "text"
+   }
+  ]
+ },
+ "about-who-we-are": {
+  "label": "About › Who We Are",
+  "fields": [
+   {
+    "name": "banner_headline",
+    "label": "Banner › Main heading",
+    "widget": "string"
+   },
+   {
+    "name": "banner_text",
+    "label": "Banner › Introduction",
+    "widget": "text"
+   },
+   {
+    "name": "t001",
+    "label": "Our Story › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Our Story › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t003",
+    "label": "Our Story › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t004",
+    "label": "Our Story › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t005",
+    "label": "Our Mission › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t006",
+    "label": "Our Mission › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t007",
+    "label": "Our Mission › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t008",
+    "label": "Our Mission › Small label 2",
+    "widget": "string"
+   },
+   {
+    "name": "t009",
+    "label": "Our Mission › Subheading 2",
+    "widget": "string"
+   },
+   {
+    "name": "t010",
+    "label": "Our Mission › Paragraph 2",
+    "widget": "text"
+   }
+  ]
+ },
+ "about-our-leaders": {
+  "label": "About › Our Leaders",
+  "fields": [
+   {
+    "name": "banner_headline",
+    "label": "Banner › Main heading",
+    "widget": "string"
+   },
+   {
+    "name": "banner_text",
+    "label": "Banner › Introduction",
+    "widget": "text"
+   },
+   {
+    "name": "t001",
+    "label": "Leadership Team › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Leadership Team › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t003",
+    "label": "Leadership Team › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t004",
+    "label": "Oversight & Standards › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t005",
+    "label": "Oversight & Standards › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t006",
+    "label": "Oversight & Standards › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t007",
+    "label": "Oversight & Standards › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t008",
+    "label": "Oversight & Standards › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t009",
+    "label": "Oversight & Standards › Subheading 2",
+    "widget": "string"
+   },
+   {
+    "name": "t010",
+    "label": "Oversight & Standards › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t011",
+    "label": "Oversight & Standards › Subheading 3",
+    "widget": "string"
+   },
+   {
+    "name": "t012",
+    "label": "Oversight & Standards › Paragraph 4",
+    "widget": "text"
+   }
+  ]
+ },
+ "about-our-people": {
+  "label": "About › Our People",
+  "fields": [
+   {
+    "name": "banner_headline",
+    "label": "Banner › Main heading",
+    "widget": "string"
+   },
+   {
+    "name": "banner_text",
+    "label": "Banner › Introduction",
+    "widget": "text"
+   },
+   {
+    "name": "t001",
+    "label": "Our Team › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Our Team › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t003",
+    "label": "Our Team › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t004",
+    "label": "Our Team › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t005",
+    "label": "Our Team › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t006",
+    "label": "Our Team › Subheading 2",
+    "widget": "string"
+   },
+   {
+    "name": "t007",
+    "label": "Our Team › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t008",
+    "label": "Our Team › Subheading 3",
+    "widget": "string"
+   },
+   {
+    "name": "t009",
+    "label": "Our Team › Paragraph 4",
+    "widget": "text"
+   }
+  ]
+ },
+ "about-shariah-ethics-committee": {
+  "label": "About › Shari'ah Ethics Committee",
+  "fields": [
+   {
+    "name": "banner_headline",
+    "label": "Banner › Main heading",
+    "widget": "string"
+   },
+   {
+    "name": "banner_text",
+    "label": "Banner › Introduction",
+    "widget": "text"
+   },
+   {
+    "name": "t001",
+    "label": "Committee Mandate › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Committee Mandate › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t003",
+    "label": "Committee Mandate › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t004",
+    "label": "Committee Mandate › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t005",
+    "label": "Committee Mandate › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t006",
+    "label": "Committee Mandate › Subheading 2",
+    "widget": "string"
+   },
+   {
+    "name": "t007",
+    "label": "Committee Mandate › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t008",
+    "label": "Committee Mandate › Subheading 3",
+    "widget": "string"
+   },
+   {
+    "name": "t009",
+    "label": "Committee Mandate › Paragraph 4",
+    "widget": "text"
+   }
+  ]
+ },
+ "about-corporate-governance": {
+  "label": "About › Corporate Governance",
+  "fields": [
+   {
+    "name": "banner_headline",
+    "label": "Banner › Main heading",
+    "widget": "string"
+   },
+   {
+    "name": "banner_text",
+    "label": "Banner › Introduction",
+    "widget": "text"
+   },
+   {
+    "name": "t001",
+    "label": "Governance Framework › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Governance Framework › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t003",
+    "label": "Governance Framework › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t004",
+    "label": "Governance Framework › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t005",
+    "label": "Governance Framework › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t006",
+    "label": "Governance Framework › Subheading 2",
+    "widget": "string"
+   },
+   {
+    "name": "t007",
+    "label": "Governance Framework › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t008",
+    "label": "Governance Framework › Subheading 3",
+    "widget": "string"
+   },
+   {
+    "name": "t009",
+    "label": "Governance Framework › Paragraph 4",
+    "widget": "text"
+   }
+  ]
+ },
+ "about-our-milestone": {
+  "label": "About › Our Milestone",
+  "fields": [
+   {
+    "name": "banner_headline",
+    "label": "Banner › Main heading",
+    "widget": "string"
+   },
+   {
+    "name": "banner_text",
+    "label": "Banner › Introduction",
+    "widget": "text"
+   },
+   {
+    "name": "t001",
+    "label": "Our Journey › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Our Journey › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t003",
+    "label": "Our Journey › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t004",
+    "label": "Our Journey › Small label 2",
+    "widget": "string"
+   },
+   {
+    "name": "t005",
+    "label": "Our Journey › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t006",
+    "label": "Our Journey › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t007",
+    "label": "Our Journey › Small label 3",
+    "widget": "string"
+   },
+   {
+    "name": "t008",
+    "label": "Our Journey › Subheading 2",
+    "widget": "string"
+   },
+   {
+    "name": "t009",
+    "label": "Our Journey › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t010",
+    "label": "Our Journey › Small label 4",
+    "widget": "string"
+   },
+   {
+    "name": "t011",
+    "label": "Our Journey › Subheading 3",
+    "widget": "string"
+   },
+   {
+    "name": "t012",
+    "label": "Our Journey › Paragraph 4",
+    "widget": "text"
+   },
+   {
+    "name": "t013",
+    "label": "Our Journey › Small label 5",
+    "widget": "string"
+   },
+   {
+    "name": "t014",
+    "label": "Our Journey › Subheading 4",
+    "widget": "string"
+   },
+   {
+    "name": "t015",
+    "label": "Our Journey › Paragraph 5",
+    "widget": "text"
+   },
+   {
+    "name": "t016",
+    "label": "Our Journey › Small label 6",
+    "widget": "string"
+   },
+   {
+    "name": "t017",
+    "label": "Our Journey › Subheading 5",
+    "widget": "string"
+   },
+   {
+    "name": "t018",
+    "label": "Our Journey › Paragraph 6",
+    "widget": "text"
+   },
+   {
+    "name": "t019",
+    "label": "Our Journey › Small label 7",
+    "widget": "string"
+   },
+   {
+    "name": "t020",
+    "label": "Our Journey › Subheading 6",
+    "widget": "string"
+   },
+   {
+    "name": "t021",
+    "label": "Our Journey › Paragraph 7",
+    "widget": "text"
+   },
+   {
+    "name": "t022",
+    "label": "Our Journey › Small label 8",
+    "widget": "string"
+   },
+   {
+    "name": "t023",
+    "label": "Our Journey › Subheading 7",
+    "widget": "string"
+   },
+   {
+    "name": "t024",
+    "label": "Our Journey › Paragraph 8",
+    "widget": "text"
+   }
+  ]
+ },
+ "services-overview": {
+  "label": "Services › Overview",
+  "fields": [
+   {
+    "name": "banner_headline",
+    "label": "Banner › Main heading",
+    "widget": "string"
+   },
+   {
+    "name": "banner_text",
+    "label": "Banner › Introduction",
+    "widget": "text"
+   },
+   {
+    "name": "t001",
+    "label": "What We Do for You › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "What We Do for You › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t003",
+    "label": "What We Do for You › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t004",
+    "label": "What We Do for You › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t005",
+    "label": "What We Do for You › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t006",
+    "label": "What We Do for You › Subheading 2",
+    "widget": "string"
+   },
+   {
+    "name": "t007",
+    "label": "What We Do for You › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t008",
+    "label": "What We Do for You › Subheading 3",
+    "widget": "string"
+   },
+   {
+    "name": "t009",
+    "label": "What We Do for You › Paragraph 4",
+    "widget": "string"
+   },
+   {
+    "name": "t010",
+    "label": "What We Do for You › Subheading 4",
+    "widget": "string"
+   },
+   {
+    "name": "t011",
+    "label": "What We Do for You › Paragraph 5",
+    "widget": "text"
+   },
+   {
+    "name": "t012",
+    "label": "What We Do for You › Subheading 5",
+    "widget": "string"
+   },
+   {
+    "name": "t013",
+    "label": "What We Do for You › Paragraph 6",
+    "widget": "text"
+   }
+  ]
+ },
+ "services-advisory": {
+  "label": "Services › Advisory",
+  "fields": [
+   {
+    "name": "banner_headline",
+    "label": "Banner › Main heading",
+    "widget": "string"
+   },
+   {
+    "name": "banner_text",
+    "label": "Banner › Introduction",
+    "widget": "text"
+   },
+   {
+    "name": "t001",
+    "label": "Service Overview › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Service Overview › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t003",
+    "label": "Service Overview › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t004",
+    "label": "Service Overview › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t005",
+    "label": "Service Overview › List item 1",
+    "widget": "string"
+   },
+   {
+    "name": "t006",
+    "label": "Service Overview › List item 2",
+    "widget": "string"
+   },
+   {
+    "name": "t007",
+    "label": "Service Overview › List item 3",
+    "widget": "string"
+   },
+   {
+    "name": "t008",
+    "label": "Service Overview › List item 4",
+    "widget": "string"
+   },
+   {
+    "name": "t009",
+    "label": "Service Overview › List item 5",
+    "widget": "string"
+   },
+   {
+    "name": "t010",
+    "label": "Service Overview › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t011",
+    "label": "Explore More › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t012",
+    "label": "Explore More › Heading 1",
+    "widget": "string"
+   }
+  ]
+ },
+ "services-training": {
+  "label": "Services › Training",
+  "fields": [
+   {
+    "name": "banner_headline",
+    "label": "Banner › Main heading",
+    "widget": "string"
+   },
+   {
+    "name": "banner_text",
+    "label": "Banner › Introduction",
+    "widget": "text"
+   },
+   {
+    "name": "t001",
+    "label": "Service Overview › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Service Overview › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t003",
+    "label": "Service Overview › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t004",
+    "label": "Service Overview › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t005",
+    "label": "Service Overview › List item 1",
+    "widget": "string"
+   },
+   {
+    "name": "t006",
+    "label": "Service Overview › List item 2",
+    "widget": "string"
+   },
+   {
+    "name": "t007",
+    "label": "Service Overview › List item 3",
+    "widget": "string"
+   },
+   {
+    "name": "t008",
+    "label": "Service Overview › List item 4",
+    "widget": "string"
+   },
+   {
+    "name": "t009",
+    "label": "Service Overview › List item 5",
+    "widget": "string"
+   },
+   {
+    "name": "t010",
+    "label": "Service Overview › List item 6",
+    "widget": "string"
+   },
+   {
+    "name": "t011",
+    "label": "Service Overview › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t012",
+    "label": "Explore More › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t013",
+    "label": "Explore More › Heading 1",
+    "widget": "string"
+   }
+  ]
+ },
+ "services-research": {
+  "label": "Services › Research",
+  "fields": [
+   {
+    "name": "banner_headline",
+    "label": "Banner › Main heading",
+    "widget": "string"
+   },
+   {
+    "name": "banner_text",
+    "label": "Banner › Introduction",
+    "widget": "text"
+   },
+   {
+    "name": "t001",
+    "label": "Service Overview › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Service Overview › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t003",
+    "label": "Service Overview › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t004",
+    "label": "Service Overview › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t005",
+    "label": "Service Overview › List item 1",
+    "widget": "text"
+   },
+   {
+    "name": "t006",
+    "label": "Service Overview › List item 2",
+    "widget": "string"
+   },
+   {
+    "name": "t007",
+    "label": "Service Overview › List item 3",
+    "widget": "string"
+   },
+   {
+    "name": "t008",
+    "label": "Service Overview › List item 4",
+    "widget": "string"
+   },
+   {
+    "name": "t009",
+    "label": "Service Overview › List item 5",
+    "widget": "string"
+   },
+   {
+    "name": "t010",
+    "label": "Service Overview › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t011",
+    "label": "Explore More › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t012",
+    "label": "Explore More › Heading 1",
+    "widget": "string"
+   }
+  ]
+ },
+ "services-halal-ethical": {
+  "label": "Services › Halal Ethical",
+  "fields": [
+   {
+    "name": "banner_headline",
+    "label": "Banner › Main heading",
+    "widget": "string"
+   },
+   {
+    "name": "banner_text",
+    "label": "Banner › Introduction",
+    "widget": "text"
+   },
+   {
+    "name": "t001",
+    "label": "Service Overview › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Service Overview › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t003",
+    "label": "Service Overview › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t004",
+    "label": "Service Overview › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t005",
+    "label": "Service Overview › List item 1",
+    "widget": "string"
+   },
+   {
+    "name": "t006",
+    "label": "Service Overview › List item 2",
+    "widget": "string"
+   },
+   {
+    "name": "t007",
+    "label": "Service Overview › List item 3",
+    "widget": "string"
+   },
+   {
+    "name": "t008",
+    "label": "Service Overview › List item 4",
+    "widget": "string"
+   },
+   {
+    "name": "t009",
+    "label": "Service Overview › List item 5",
+    "widget": "string"
+   },
+   {
+    "name": "t010",
+    "label": "Service Overview › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t011",
+    "label": "Explore More › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t012",
+    "label": "Explore More › Heading 1",
+    "widget": "string"
+   }
+  ]
+ },
+ "services-farm-management": {
+  "label": "Services › Farm Management",
+  "fields": [
+   {
+    "name": "banner_headline",
+    "label": "Banner › Main heading",
+    "widget": "string"
+   },
+   {
+    "name": "banner_text",
+    "label": "Banner › Introduction",
+    "widget": "text"
+   },
+   {
+    "name": "t001",
+    "label": "Service Overview › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Service Overview › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t003",
+    "label": "Service Overview › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t004",
+    "label": "Service Overview › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t005",
+    "label": "Service Overview › List item 1",
+    "widget": "string"
+   },
+   {
+    "name": "t006",
+    "label": "Service Overview › List item 2",
+    "widget": "string"
+   },
+   {
+    "name": "t007",
+    "label": "Service Overview › List item 3",
+    "widget": "string"
+   },
+   {
+    "name": "t008",
+    "label": "Service Overview › List item 4",
+    "widget": "string"
+   },
+   {
+    "name": "t009",
+    "label": "Service Overview › List item 5",
+    "widget": "string"
+   },
+   {
+    "name": "t010",
+    "label": "Service Overview › List item 6",
+    "widget": "text"
+   },
+   {
+    "name": "t011",
+    "label": "Service Overview › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t012",
+    "label": "Farm Management ERP Software › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t013",
+    "label": "Farm Management ERP Software › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t014",
+    "label": "Farm Management ERP Software › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t015",
+    "label": "Farm Management ERP Software › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t016",
+    "label": "Farm Management ERP Software › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t017",
+    "label": "Farm Management ERP Software › Subheading 2",
+    "widget": "string"
+   },
+   {
+    "name": "t018",
+    "label": "Farm Management ERP Software › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t019",
+    "label": "Farm Management ERP Software › Subheading 3",
+    "widget": "string"
+   },
+   {
+    "name": "t020",
+    "label": "Farm Management ERP Software › Paragraph 4",
+    "widget": "text"
+   },
+   {
+    "name": "t021",
+    "label": "Farm Management ERP Software › Subheading 4",
+    "widget": "string"
+   },
+   {
+    "name": "t022",
+    "label": "Farm Management ERP Software › Paragraph 5",
+    "widget": "text"
+   },
+   {
+    "name": "t023",
+    "label": "Farm Management ERP Software › Subheading 5",
+    "widget": "string"
+   },
+   {
+    "name": "t024",
+    "label": "Farm Management ERP Software › Paragraph 6",
+    "widget": "text"
+   },
+   {
+    "name": "t025",
+    "label": "Farm Management ERP Software › Subheading 6",
+    "widget": "string"
+   },
+   {
+    "name": "t026",
+    "label": "Farm Management ERP Software › Paragraph 7",
+    "widget": "text"
+   },
+   {
+    "name": "t027",
+    "label": "Farm Management ERP Software › Subheading 7",
+    "widget": "string"
+   },
+   {
+    "name": "t028",
+    "label": "Farm Management ERP Software › Paragraph 8",
+    "widget": "text"
+   },
+   {
+    "name": "t029",
+    "label": "Farm Management ERP Software › Subheading 8",
+    "widget": "string"
+   },
+   {
+    "name": "t030",
+    "label": "Farm Management ERP Software › Paragraph 9",
+    "widget": "string"
+   },
+   {
+    "name": "t031",
+    "label": "Farm Management ERP Software › Subheading 9",
+    "widget": "string"
+   },
+   {
+    "name": "t032",
+    "label": "Farm Management ERP Software › Paragraph 10",
+    "widget": "text"
+   },
+   {
+    "name": "t033",
+    "label": "Farm Management ERP Software › Subheading 10",
+    "widget": "string"
+   },
+   {
+    "name": "t034",
+    "label": "Farm Management ERP Software › Paragraph 11",
+    "widget": "text"
+   },
+   {
+    "name": "t035",
+    "label": "Explore More › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t036",
+    "label": "Explore More › Heading 1",
+    "widget": "string"
+   }
+  ]
+ },
+ "services-shared": {
+  "label": "Services › Closing banner (all service pages)",
+  "fields": [
+   {
+    "name": "t001",
+    "label": "Get in Touch › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Get in Touch › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t003",
+    "label": "Get in Touch › Paragraph 1",
+    "widget": "text"
+   }
+  ]
+ },
+ "products": {
+  "label": "Products page",
+  "fields": [
+   {
+    "name": "t001",
+    "label": "Banner › Main heading",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Banner › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t003",
+    "label": "Order Online › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t004",
+    "label": "Order Online › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t005",
+    "label": "Order Online › Paragraph 1",
+    "widget": "text"
+   }
+  ]
+ },
+ "sustainability": {
+  "label": "Sustainability",
+  "fields": [
+   {
+    "name": "t001",
+    "label": "Banner › Main heading",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Banner › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t003",
+    "label": "Our Framework › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t004",
+    "label": "Our Framework › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t005",
+    "label": "Our Framework › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t006",
+    "label": "Our Framework › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t007",
+    "label": "Sustainability Pillars › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t008",
+    "label": "Sustainability Pillars › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t009",
+    "label": "Sustainability Pillars › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t010",
+    "label": "Sustainability Pillars › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t011",
+    "label": "Sustainability Pillars › Subheading 2",
+    "widget": "string"
+   },
+   {
+    "name": "t012",
+    "label": "Sustainability Pillars › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t013",
+    "label": "Sustainability Pillars › Subheading 3",
+    "widget": "string"
+   },
+   {
+    "name": "t014",
+    "label": "Sustainability Pillars › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t015",
+    "label": "2030 Targets › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t016",
+    "label": "2030 Targets › Small label 2",
+    "widget": "string"
+   },
+   {
+    "name": "t017",
+    "label": "2030 Targets › Highlight 1",
+    "widget": "string"
+   },
+   {
+    "name": "t018",
+    "label": "2030 Targets › Small label 3",
+    "widget": "string"
+   },
+   {
+    "name": "t019",
+    "label": "2030 Targets › Highlight 2",
+    "widget": "string"
+   },
+   {
+    "name": "t020",
+    "label": "2030 Targets › Small label 4",
+    "widget": "string"
+   },
+   {
+    "name": "t021",
+    "label": "2030 Targets › Highlight 3",
+    "widget": "string"
+   },
+   {
+    "name": "t022",
+    "label": "2030 Targets › Small label 5",
+    "widget": "string"
+   },
+   {
+    "name": "t023",
+    "label": "2030 Targets › Highlight 4",
+    "widget": "string"
+   },
+   {
+    "name": "t024",
+    "label": "2030 Targets › Small label 6",
+    "widget": "string"
+   },
+   {
+    "name": "t025",
+    "label": "2030 Targets › Highlight 5",
+    "widget": "string"
+   },
+   {
+    "name": "t026",
+    "label": "Sustainability Pillar › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t027",
+    "label": "Sustainability Pillar › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t028",
+    "label": "Sustainability Pillar › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t029",
+    "label": "Sustainability Pillar › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t030",
+    "label": "Sustainability Pillar › List item 1",
+    "widget": "string"
+   },
+   {
+    "name": "t031",
+    "label": "Sustainability Pillar › List item 2",
+    "widget": "string"
+   },
+   {
+    "name": "t032",
+    "label": "Sustainability Pillar › List item 3",
+    "widget": "string"
+   },
+   {
+    "name": "t033",
+    "label": "Sustainability Pillar › List item 4",
+    "widget": "string"
+   },
+   {
+    "name": "t034",
+    "label": "Sustainability Pillar › List item 5",
+    "widget": "string"
+   },
+   {
+    "name": "t035",
+    "label": "Sustainability Pillar › Small label 2",
+    "widget": "string"
+   },
+   {
+    "name": "t036",
+    "label": "Sustainability Pillar › Heading 2",
+    "widget": "string"
+   },
+   {
+    "name": "t037",
+    "label": "Sustainability Pillar › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t038",
+    "label": "Sustainability Pillar › Subheading 2",
+    "widget": "string"
+   },
+   {
+    "name": "t039",
+    "label": "Sustainability Pillar › List item 6",
+    "widget": "string"
+   },
+   {
+    "name": "t040",
+    "label": "Sustainability Pillar › List item 7",
+    "widget": "string"
+   },
+   {
+    "name": "t041",
+    "label": "Sustainability Pillar › List item 8",
+    "widget": "string"
+   },
+   {
+    "name": "t042",
+    "label": "Sustainability Pillar › List item 9",
+    "widget": "string"
+   },
+   {
+    "name": "t043",
+    "label": "Sustainability Pillar › List item 10",
+    "widget": "string"
+   },
+   {
+    "name": "t044",
+    "label": "Sustainability Pillar › List item 11",
+    "widget": "string"
+   },
+   {
+    "name": "t045",
+    "label": "Sustainability Pillar › Small label 3",
+    "widget": "string"
+   },
+   {
+    "name": "t046",
+    "label": "Sustainability Pillar › Heading 3",
+    "widget": "string"
+   },
+   {
+    "name": "t047",
+    "label": "Sustainability Pillar › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t048",
+    "label": "Sustainability Pillar › Subheading 3",
+    "widget": "string"
+   },
+   {
+    "name": "t049",
+    "label": "Sustainability Pillar › List item 12",
+    "widget": "string"
+   },
+   {
+    "name": "t050",
+    "label": "Sustainability Pillar › List item 13",
+    "widget": "string"
+   },
+   {
+    "name": "t051",
+    "label": "Sustainability Pillar › List item 14",
+    "widget": "string"
+   },
+   {
+    "name": "t052",
+    "label": "Sustainability Pillar › List item 15",
+    "widget": "string"
+   },
+   {
+    "name": "t053",
+    "label": "Sustainability Pillar › List item 16",
+    "widget": "string"
+   },
+   {
+    "name": "t054",
+    "label": "Governance › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t055",
+    "label": "Governance › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t056",
+    "label": "Governance › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t057",
+    "label": "Governance › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t058",
+    "label": "Governance › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t059",
+    "label": "Governance › Subheading 2",
+    "widget": "string"
+   },
+   {
+    "name": "t060",
+    "label": "Governance › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t061",
+    "label": "Governance › Subheading 3",
+    "widget": "string"
+   },
+   {
+    "name": "t062",
+    "label": "Governance › Paragraph 4",
+    "widget": "string"
+   },
+   {
+    "name": "t063",
+    "label": "Long-Term Ambition › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t064",
+    "label": "Long-Term Ambition › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t065",
+    "label": "Long-Term Ambition › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t066",
+    "label": "Transparency › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t067",
+    "label": "Transparency › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t068",
+    "label": "Transparency › Paragraph 1",
+    "widget": "text"
+   }
+  ]
+ },
+ "careers": {
+  "label": "Work for Us",
+  "fields": [
+   {
+    "name": "t001",
+    "label": "Banner › Main heading",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Banner › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t003",
+    "label": "Why Join Us › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t004",
+    "label": "Why Join Us › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t005",
+    "label": "Why Join Us › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t006",
+    "label": "Why Join Us › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t007",
+    "label": "Why Join Us › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t008",
+    "label": "Why Join Us › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t009",
+    "label": "Why Join Us › Subheading 2",
+    "widget": "string"
+   },
+   {
+    "name": "t010",
+    "label": "Why Join Us › Paragraph 4",
+    "widget": "text"
+   },
+   {
+    "name": "t011",
+    "label": "Why Join Us › Subheading 3",
+    "widget": "string"
+   },
+   {
+    "name": "t012",
+    "label": "Why Join Us › Paragraph 5",
+    "widget": "text"
+   },
+   {
+    "name": "t013",
+    "label": "Why Join Us › Subheading 4",
+    "widget": "string"
+   },
+   {
+    "name": "t014",
+    "label": "Why Join Us › Paragraph 6",
+    "widget": "text"
+   },
+   {
+    "name": "t015",
+    "label": "Why Join Us › Subheading 5",
+    "widget": "string"
+   },
+   {
+    "name": "t016",
+    "label": "Why Join Us › Paragraph 7",
+    "widget": "text"
+   },
+   {
+    "name": "t017",
+    "label": "Why Join Us › Subheading 6",
+    "widget": "string"
+   },
+   {
+    "name": "t018",
+    "label": "Why Join Us › Paragraph 8",
+    "widget": "text"
+   },
+   {
+    "name": "t019",
+    "label": "Career Paths › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t020",
+    "label": "Career Paths › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t021",
+    "label": "Career Paths › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t022",
+    "label": "Career Paths › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t023",
+    "label": "Career Paths › Subheading 2",
+    "widget": "string"
+   },
+   {
+    "name": "t024",
+    "label": "Career Paths › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t025",
+    "label": "Career Paths › Subheading 3",
+    "widget": "string"
+   },
+   {
+    "name": "t026",
+    "label": "Career Paths › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t027",
+    "label": "Vacancies › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t028",
+    "label": "Vacancies › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t029",
+    "label": "Vacancies › Paragraph 1",
+    "widget": "string"
+   },
+   {
+    "name": "t030",
+    "label": "How to Apply › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t031",
+    "label": "How to Apply › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t032",
+    "label": "How to Apply › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t033",
+    "label": "How to Apply › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t034",
+    "label": "How to Apply › Subheading 2",
+    "widget": "string"
+   },
+   {
+    "name": "t035",
+    "label": "How to Apply › Paragraph 2",
+    "widget": "string"
+   },
+   {
+    "name": "t036",
+    "label": "How to Apply › Subheading 3",
+    "widget": "string"
+   },
+   {
+    "name": "t037",
+    "label": "How to Apply › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t038",
+    "label": "How to Apply › Subheading 4",
+    "widget": "string"
+   },
+   {
+    "name": "t039",
+    "label": "How to Apply › Paragraph 4",
+    "widget": "text"
+   },
+   {
+    "name": "t040",
+    "label": "How to Apply › Subheading 5",
+    "widget": "string"
+   },
+   {
+    "name": "t041",
+    "label": "How to Apply › Paragraph 5",
+    "widget": "text"
+   },
+   {
+    "name": "t042",
+    "label": "Candidate Portal › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t043",
+    "label": "Candidate Portal › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t044",
+    "label": "Candidate Portal › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t045",
+    "label": "Candidate Portal › List item 1",
+    "widget": "string"
+   },
+   {
+    "name": "t046",
+    "label": "Candidate Portal › List item 2",
+    "widget": "string"
+   },
+   {
+    "name": "t047",
+    "label": "Candidate Portal › List item 3",
+    "widget": "string"
+   },
+   {
+    "name": "t048",
+    "label": "Candidate Portal › List item 4",
+    "widget": "string"
+   },
+   {
+    "name": "t049",
+    "label": "Candidate Portal › List item 5",
+    "widget": "text"
+   },
+   {
+    "name": "t050",
+    "label": "Candidate Portal › List item 6",
+    "widget": "text"
+   },
+   {
+    "name": "t051",
+    "label": "Candidate Portal › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t052",
+    "label": "Partnerships › Small label 1",
+    "widget": "string"
+   },
+   {
+    "name": "t053",
+    "label": "Partnerships › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t054",
+    "label": "Partnerships › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t055",
+    "label": "Partnerships › Subheading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t056",
+    "label": "Partnerships › Paragraph 2",
+    "widget": "text"
+   }
+  ]
+ },
+ "privacy": {
+  "label": "Privacy Policy",
+  "fields": [
+   {
+    "name": "t001",
+    "label": "Banner › Main heading",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Banner › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t003",
+    "label": "Who We Are › Paragraph 1",
+    "widget": "string"
+   },
+   {
+    "name": "t004",
+    "label": "Who We Are › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t005",
+    "label": "Who We Are › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t006",
+    "label": "Who We Are › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t007",
+    "label": "Who We Are › Paragraph 4",
+    "widget": "text"
+   },
+   {
+    "name": "t008",
+    "label": "Information We Collect › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t009",
+    "label": "Information We Collect › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t010",
+    "label": "Information We Collect › List item 1",
+    "widget": "text"
+   },
+   {
+    "name": "t011",
+    "label": "Information We Collect › List item 2",
+    "widget": "text"
+   },
+   {
+    "name": "t012",
+    "label": "Information We Collect › List item 3",
+    "widget": "text"
+   },
+   {
+    "name": "t013",
+    "label": "Information We Collect › List item 4",
+    "widget": "text"
+   },
+   {
+    "name": "t014",
+    "label": "Information We Collect › List item 5",
+    "widget": "text"
+   },
+   {
+    "name": "t015",
+    "label": "Information We Collect › List item 6",
+    "widget": "text"
+   },
+   {
+    "name": "t016",
+    "label": "Information We Collect › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t017",
+    "label": "How We Use Your Information › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t018",
+    "label": "How We Use Your Information › Paragraph 1",
+    "widget": "string"
+   },
+   {
+    "name": "t019",
+    "label": "How We Use Your Information › List item 1",
+    "widget": "text"
+   },
+   {
+    "name": "t020",
+    "label": "How We Use Your Information › List item 2",
+    "widget": "text"
+   },
+   {
+    "name": "t021",
+    "label": "How We Use Your Information › List item 3",
+    "widget": "text"
+   },
+   {
+    "name": "t022",
+    "label": "How We Use Your Information › List item 4",
+    "widget": "string"
+   },
+   {
+    "name": "t023",
+    "label": "How We Use Your Information › List item 5",
+    "widget": "text"
+   },
+   {
+    "name": "t024",
+    "label": "How We Use Your Information › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t025",
+    "label": "How We Use Your Information › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t026",
+    "label": "Who We Share It With › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t027",
+    "label": "Who We Share It With › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t028",
+    "label": "Who We Share It With › List item 1",
+    "widget": "text"
+   },
+   {
+    "name": "t029",
+    "label": "Who We Share It With › List item 2",
+    "widget": "text"
+   },
+   {
+    "name": "t030",
+    "label": "Who We Share It With › List item 3",
+    "widget": "text"
+   },
+   {
+    "name": "t031",
+    "label": "Who We Share It With › List item 4",
+    "widget": "text"
+   },
+   {
+    "name": "t032",
+    "label": "Who We Share It With › List item 5",
+    "widget": "string"
+   },
+   {
+    "name": "t033",
+    "label": "Who We Share It With › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t034",
+    "label": "International Transfers › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t035",
+    "label": "International Transfers › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t036",
+    "label": "How Long We Keep It › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t037",
+    "label": "How Long We Keep It › List item 1",
+    "widget": "text"
+   },
+   {
+    "name": "t038",
+    "label": "How Long We Keep It › List item 2",
+    "widget": "text"
+   },
+   {
+    "name": "t039",
+    "label": "How Long We Keep It › List item 3",
+    "widget": "text"
+   },
+   {
+    "name": "t040",
+    "label": "How Long We Keep It › List item 4",
+    "widget": "text"
+   },
+   {
+    "name": "t041",
+    "label": "How Long We Keep It › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t042",
+    "label": "How We Protect It › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t043",
+    "label": "How We Protect It › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t044",
+    "label": "Your Rights › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t045",
+    "label": "Your Rights › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t046",
+    "label": "Your Rights › List item 1",
+    "widget": "string"
+   },
+   {
+    "name": "t047",
+    "label": "Your Rights › List item 2",
+    "widget": "string"
+   },
+   {
+    "name": "t048",
+    "label": "Your Rights › List item 3",
+    "widget": "text"
+   },
+   {
+    "name": "t049",
+    "label": "Your Rights › List item 4",
+    "widget": "text"
+   },
+   {
+    "name": "t050",
+    "label": "Your Rights › List item 5",
+    "widget": "string"
+   },
+   {
+    "name": "t051",
+    "label": "Your Rights › List item 6",
+    "widget": "string"
+   },
+   {
+    "name": "t052",
+    "label": "Your Rights › List item 7",
+    "widget": "text"
+   },
+   {
+    "name": "t053",
+    "label": "Your Rights › List item 8",
+    "widget": "string"
+   },
+   {
+    "name": "t054",
+    "label": "Your Rights › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t055",
+    "label": "Your Rights › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t056",
+    "label": "Cookies and Browser Storage › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t057",
+    "label": "Cookies and Browser Storage › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t058",
+    "label": "Cookies and Browser Storage › List item 1",
+    "widget": "string"
+   },
+   {
+    "name": "t059",
+    "label": "Cookies and Browser Storage › List item 2",
+    "widget": "text"
+   },
+   {
+    "name": "t060",
+    "label": "Cookies and Browser Storage › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t061",
+    "label": "Changes to This Policy › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t062",
+    "label": "Changes to This Policy › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t063",
+    "label": "Contact Us › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t064",
+    "label": "Contact Us › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t065",
+    "label": "Contact Us › List item 1",
+    "widget": "string"
+   },
+   {
+    "name": "t066",
+    "label": "Contact Us › List item 2",
+    "widget": "text"
+   }
+  ]
+ },
+ "terms": {
+  "label": "Terms of Use",
+  "fields": [
+   {
+    "name": "t001",
+    "label": "Banner › Main heading",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Banner › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t003",
+    "label": "About These Terms › Paragraph 1",
+    "widget": "string"
+   },
+   {
+    "name": "t004",
+    "label": "About These Terms › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t005",
+    "label": "About These Terms › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t006",
+    "label": "About These Terms › Paragraph 3",
+    "widget": "text"
+   },
+   {
+    "name": "t007",
+    "label": "Using the Website › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t008",
+    "label": "Using the Website › Paragraph 1",
+    "widget": "string"
+   },
+   {
+    "name": "t009",
+    "label": "Using the Website › List item 1",
+    "widget": "text"
+   },
+   {
+    "name": "t010",
+    "label": "Using the Website › List item 2",
+    "widget": "text"
+   },
+   {
+    "name": "t011",
+    "label": "Using the Website › List item 3",
+    "widget": "text"
+   },
+   {
+    "name": "t012",
+    "label": "Using the Website › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t013",
+    "label": "Orders and Prices › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t014",
+    "label": "Orders and Prices › List item 1",
+    "widget": "text"
+   },
+   {
+    "name": "t015",
+    "label": "Orders and Prices › List item 2",
+    "widget": "text"
+   },
+   {
+    "name": "t016",
+    "label": "Orders and Prices › List item 3",
+    "widget": "text"
+   },
+   {
+    "name": "t017",
+    "label": "Orders and Prices › List item 4",
+    "widget": "text"
+   },
+   {
+    "name": "t018",
+    "label": "Orders and Prices › List item 5",
+    "widget": "text"
+   },
+   {
+    "name": "t019",
+    "label": "Orders and Prices › List item 6",
+    "widget": "text"
+   },
+   {
+    "name": "t020",
+    "label": "Orders and Prices › List item 7",
+    "widget": "string"
+   },
+   {
+    "name": "t021",
+    "label": "Cancellations and Refunds › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t022",
+    "label": "Cancellations and Refunds › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t023",
+    "label": "Our Services › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t024",
+    "label": "Our Services › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t025",
+    "label": "Our Services › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t026",
+    "label": "Candidate Accounts and Applications › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t027",
+    "label": "Candidate Accounts and Applications › List item 1",
+    "widget": "text"
+   },
+   {
+    "name": "t028",
+    "label": "Candidate Accounts and Applications › List item 2",
+    "widget": "text"
+   },
+   {
+    "name": "t029",
+    "label": "Candidate Accounts and Applications › List item 3",
+    "widget": "text"
+   },
+   {
+    "name": "t030",
+    "label": "Candidate Accounts and Applications › List item 4",
+    "widget": "text"
+   },
+   {
+    "name": "t031",
+    "label": "Candidate Accounts and Applications › List item 5",
+    "widget": "text"
+   },
+   {
+    "name": "t032",
+    "label": "Candidate Accounts and Applications › List item 6",
+    "widget": "text"
+   },
+   {
+    "name": "t033",
+    "label": "Intellectual Property › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t034",
+    "label": "Intellectual Property › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t035",
+    "label": "Intellectual Property › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t036",
+    "label": "Third-Party Services and Links › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t037",
+    "label": "Third-Party Services and Links › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t038",
+    "label": "Disclaimers and Liability › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t039",
+    "label": "Disclaimers and Liability › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t040",
+    "label": "Disclaimers and Liability › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t041",
+    "label": "Governing Law and Disputes › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t042",
+    "label": "Governing Law and Disputes › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t043",
+    "label": "Changes to These Terms › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t044",
+    "label": "Changes to These Terms › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t045",
+    "label": "Contact Us › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t046",
+    "label": "Contact Us › List item 1",
+    "widget": "string"
+   },
+   {
+    "name": "t047",
+    "label": "Contact Us › List item 2",
+    "widget": "text"
+   }
+  ]
+ },
+ "footer": {
+  "label": "Footer",
+  "fields": [
+   {
+    "name": "t001",
+    "label": "Footer › Heading 1",
+    "widget": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Footer › Heading 2",
+    "widget": "string"
+   },
+   {
+    "name": "t003",
+    "label": "Footer › Heading 3",
+    "widget": "string"
+   },
+   {
+    "name": "t004",
+    "label": "Footer › Paragraph 1",
+    "widget": "text"
+   },
+   {
+    "name": "t005",
+    "label": "Footer › Paragraph 2",
+    "widget": "text"
+   },
+   {
+    "name": "t006",
+    "label": "Footer › Paragraph 3",
+    "widget": "string"
+   }
+  ]
+ }
+}

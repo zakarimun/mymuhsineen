@@ -1,0 +1,34 @@
+{
+  "zones": [
+    {
+      "name": "Farm Pickup - Shafa",
+      "base_fee": 0,
+      "per_kg": 0,
+      "default": true
+    },
+    {
+      "name": "Bono East / Techiman / Atebubu",
+      "base_fee": 80,
+      "per_kg": 2,
+      "default": false
+    },
+    {
+      "name": "Kumasi / Ashanti Region",
+      "base_fee": 180,
+      "per_kg": 3,
+      "default": false
+    },
+    {
+      "name": "Greater Accra & Tema",
+      "base_fee": 250,
+      "per_kg": 4,
+      "default": false
+    },
+    {
+      "name": "Tamale / Northern Regions",
+      "base_fee": 260,
+      "per_kg": 4,
+      "default": false
+    }
+  ]
+}

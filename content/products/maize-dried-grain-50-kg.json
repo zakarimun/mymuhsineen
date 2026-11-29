@@ -1,0 +1,14 @@
+{
+  "name": "Maize, Dried Grain (50 kg)",
+  "category": "crops",
+  "type_label": "Maize",
+  "badge": "Grain",
+  "size_text": "50 kg Bag",
+  "weight_kg": 50,
+  "age_text": "Current Harvest",
+  "price": 420,
+  "featured": true,
+  "image": "/images/what-agg.jpg",
+  "description": "Sun-dried, cleaned maize grown in Sene West, for food processing, milling and poultry feed.",
+  "order": 40
+}

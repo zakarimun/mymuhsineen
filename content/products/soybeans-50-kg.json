@@ -1,0 +1,14 @@
+{
+  "name": "Soybeans (50 kg)",
+  "category": "crops",
+  "type_label": "Legume",
+  "badge": "Legume",
+  "size_text": "50 kg Bag",
+  "weight_kg": 50,
+  "age_text": "Current Harvest",
+  "price": 560,
+  "featured": false,
+  "image": "",
+  "description": "Clean, dried soybeans for feed mills, oil processing and household use.",
+  "order": 50
+}

@@ -1,0 +1,14 @@
+{
+  "name": "West African Dwarf Buck",
+  "category": "goats",
+  "type_label": "WAD Goat",
+  "badge": "Meat Goat",
+  "size_text": "18 - 22 kg",
+  "weight_kg": 20,
+  "age_text": "10 months",
+  "price": 1150,
+  "featured": true,
+  "image": "/images/goat-wad.jpg",
+  "description": "Hardy local goat reared in Shafa under Shari'ah-compliant husbandry for households, naming ceremonies and Eid.",
+  "order": 10
+}

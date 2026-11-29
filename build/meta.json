@@ -1,0 +1,78 @@
+{
+ "about": {
+  "who-we-are": {
+   "photo": "images/who.jpg",
+   "headline": "Ethical Agriculture Rooted in Bono East",
+   "title": "Who We Are",
+   "desc": "An ethical, Shari'ah-compliant commercial agriculture enterprise in the Sene West District of Bono East, Ghana, with our farm in Shafa and corporate office in Kwame Danso."
+  },
+  "our-leaders": {
+   "photo": "images/leaders.jpg",
+   "headline": "Experienced Leadership, Accountable Stewardship",
+   "title": "Our Leaders",
+   "desc": "Executive and operational leaders guiding Muhsineen Farms Ltd from our Kwame Danso office and Shafa farm."
+  },
+  "our-people": {
+   "photo": "images/people.jpg",
+   "headline": "The Team Behind Every Harvest",
+   "title": "Our People",
+   "desc": "Our farm stewards, field aggregation team, and administrative staff building ethical rural agribusiness."
+  },
+  "shariah-ethics-committee": {
+   "photo": "images/shariah.jpg",
+   "headline": "Independent Ethical Oversight",
+   "title": "Shari'ah & Ethics Committee",
+   "desc": "Independent oversight ensuring Halal permissibility, Riba-free transactions, animal welfare, and Maslaha."
+  },
+  "corporate-governance": {
+   "photo": "images/gov.jpg",
+   "headline": "Transparent, Accountable, Compliant",
+   "title": "Corporate Governance",
+   "desc": "Operating under the laws of Ghana with Takaful risk discipline, local inclusion, and transparent stewardship."
+  },
+  "our-milestone": {
+   "photo": "images/mile.jpg",
+   "headline": "From Shafa to West Africa",
+   "title": "Our Milestones",
+   "desc": "From our start in Shafa in 2024 and incorporation in 2026 to phased expansion."
+  }
+ },
+ "services": {
+  "overview": {
+   "photo": "images/services.jpg",
+   "crumb": "Services",
+   "title": "Agricultural Expertise, Proven on Our Own Farm",
+   "desc": "Advisory, training, research and management services for farmers, investors and institutions, built on hands-on experience on our farm in Shafa."
+  },
+  "advisory": {
+   "photo": "images/what.jpg",
+   "crumb": "Agribusiness Advisory",
+   "title": "Plan Agricultural Ventures That Work",
+   "desc": "Practical planning and market strategy for agricultural ventures in Ghana's middle belt."
+  },
+  "training": {
+   "photo": "images/people.jpg",
+   "crumb": "Agribusiness Training",
+   "title": "Practical Skills, Taught on a Working Farm",
+   "desc": "Hands-on courses in husbandry, feed and agronomy, taught on a working farm in Shafa."
+  },
+  "research": {
+   "photo": "images/mile.jpg",
+   "crumb": "Research & Innovation",
+   "title": "Turning Field Trials into Proven Practice",
+   "desc": "On-farm trials that turn new ideas into proven practice for Bono East farmers."
+  },
+  "halal-ethical": {
+   "photo": "images/products.jpg",
+   "crumb": "Halal & Ethical Farming",
+   "title": "Livestock Raised the Right Way",
+   "desc": "Raising and sourcing livestock in line with Shari'ah principles and high welfare standards."
+  },
+  "farm-management": {
+   "photo": "images/leaders.jpg",
+   "crumb": "Farm Management Solution",
+   "title": "Your Farm, Professionally Run",
+   "desc": "Professional management for your farm, powered by our Farm Management ERP software for records, stock and finances."
+  }
+ }
+}

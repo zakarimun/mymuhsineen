@@ -1,0 +1,14 @@
+{
+  "name": "Cowpea / Beans (50 kg)",
+  "category": "crops",
+  "type_label": "Legume",
+  "badge": "Legume",
+  "size_text": "50 kg Bag",
+  "weight_kg": 50,
+  "age_text": "Current Harvest",
+  "price": 650,
+  "featured": false,
+  "image": "",
+  "description": "Sorted local cowpea, a staple for households, food vendors and caterers.",
+  "order": 60
+}

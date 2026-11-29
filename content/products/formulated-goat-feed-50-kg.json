@@ -1,0 +1,14 @@
+{
+  "name": "Formulated Goat Feed (50 kg)",
+  "category": "crops",
+  "type_label": "Animal Feed",
+  "badge": "Feed",
+  "size_text": "50 kg Sack",
+  "weight_kg": 50,
+  "age_text": "Fresh Batch",
+  "price": 180,
+  "featured": false,
+  "image": "",
+  "description": "Balanced ration milled from our own maize, legumes and fodder for steady goat growth.",
+  "order": 70
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Boer-Cross Stud Buck",
+  "category": "goats",
+  "type_label": "Boer-Cross Goat",
+  "badge": "Stud Buck",
+  "size_text": "40 - 45 kg",
+  "weight_kg": 42.5,
+  "age_text": "16 months",
+  "price": 3600,
+  "featured": false,
+  "image": "/images/goat-boer-buck.jpg",
+  "description": "High-growth breeding buck selected to improve birth weights and meat yield in your herd.",
+  "order": 30
+}

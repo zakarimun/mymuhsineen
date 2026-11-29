@@ -1,0 +1,14 @@
+{
+  "name": "Hay & Fodder Bale (~20 kg)",
+  "category": "crops",
+  "type_label": "Fodder",
+  "badge": "Fodder",
+  "size_text": "~20 kg Bale",
+  "weight_kg": 20,
+  "age_text": "Seasonal",
+  "price": 60,
+  "featured": false,
+  "image": "",
+  "description": "Dried grass and legume fodder for dry-season feeding of goats and other ruminants.",
+  "order": 80
+}

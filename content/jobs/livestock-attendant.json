@@ -1,0 +1,22 @@
+{
+  "title": "Livestock Attendant",
+  "career_path": "Farm & Field",
+  "department": "Farm Operations",
+  "location": "Shafa Farm",
+  "employment_type": "Full-time",
+  "closing": "Open until filled",
+  "summary": "Care for our goats every day: feeding, watering, cleaning and keeping a close eye on their health.",
+  "responsibilities": [
+    "Feed and water animals on schedule",
+    "Clean pens and maintain housing",
+    "Watch for signs of illness and report promptly",
+    "Help with weighing, grazing and loading animals"
+  ],
+  "requirements": [
+    "Experience handling goats or other livestock",
+    "Reliable, hardworking and kind to animals",
+    "Basic reading and record-keeping",
+    "Living in or near Shafa"
+  ],
+  "order": 40
+}

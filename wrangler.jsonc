@@ -1,0 +1,13 @@
+// Cloudflare Workers settings. Cloudflare runs "build" on every published change, then serves the website/ folder.
+{
+  "name": "muhsineen-farms",
+  "compatibility_date": "2026-11-01",
+  "build": {
+    "command": "python3 -m venv .venv && .venv/bin/pip install -q -r build/requirements.txt && .venv/bin/python build/build.py"
+  },
+  "assets": {
+    "directory": "./website",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

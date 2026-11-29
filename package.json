@@ -1,0 +1,8 @@
+{
+  "name": "muhsineen-farms-website",
+  "private": true,
+  "description": "Pins the Cloudflare deploy tool (Wrangler) used by Workers Builds.",
+  "devDependencies": {
+    "wrangler": "4.162.0"
+  }
+}

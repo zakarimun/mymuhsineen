@@ -1,14 +1,15 @@
 {
   "name": "Boer-Cross Breeding Doe",
   "category": "goats",
+  "price": 1200,
+  "description": "Selected female breeding goat for farmers.",
   "type_label": "Boer-Cross Goat",
   "badge": "Breeding Stock",
   "size_text": "28 - 32 kg",
   "weight_kg": 30,
   "age_text": "12 months",
-  "price": 2800,
-  "featured": true,
   "image": "/images/goat-boer-doe.jpg",
-  "description": "Selected female breeding goat for farmers building or upgrading a commercial herd.",
+  "featured": true,
+  "hidden": false,
   "order": 20
 }
